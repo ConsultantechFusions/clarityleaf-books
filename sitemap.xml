@@ -1,7 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://consultantechfusions.github.io/clarityleaf-books/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://consultantechfusions.github.io/clarityleaf-books/maya.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://consultantechfusions.github.io/clarityleaf-books/maya-ar.html</loc><lastmod>2026-12-01</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://consultantechfusions.github.io/clarityleaf-books/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://consultantechfusions.github.io/clarityleaf-books/maya.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://consultantechfusions.github.io/clarityleaf-books/maya.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://consultantechfusions.github.io/clarityleaf-books/maya-ar.html"/>
+  </url>
+  <url><loc>https://consultantechfusions.github.io/clarityleaf-books/maya-ar.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://consultantechfusions.github.io/clarityleaf-books/maya-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://consultantechfusions.github.io/clarityleaf-books/maya.html"/>
+  </url>
   <url><loc>https://consultantechfusions.github.io/clarityleaf-books/voice.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://consultantechfusions.github.io/clarityleaf-books/about.html</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://consultantechfusions.github.io/clarityleaf-books/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://consultantechfusions.github.io/clarityleaf-books/about-ar.html"/>
+  </url>
+  <url><loc>https://consultantechfusions.github.io/clarityleaf-books/about-ar.html</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://consultantechfusions.github.io/clarityleaf-books/about-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://consultantechfusions.github.io/clarityleaf-books/about.html"/>
+  </url>
 </urlset>
